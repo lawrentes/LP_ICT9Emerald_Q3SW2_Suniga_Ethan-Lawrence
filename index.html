@@ -3,97 +3,143 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Practice Activity</title>
-
+    <title>Q3 Seatwork 2</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <style>
-        body {font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-              background-color: rgb(246, 238, 230);
-              display: flex;
-              justify-content: center;
-              align-items: center;
-              height: 100vh;
-              margin: 0;
+         body{
+              background-image: url(imagecar.jpg); 
+              background-size: cover;
+              background-repeat: no-repeat;
+              background-position: center;
+              background-attachment: fixed;
+              backdrop-filter: blur(2px);
             }
-        form {background-color: rgb(69, 82, 57);
-              padding: 30px 25px;
-              border-radius: 10px;
-              width: 320px;
-        }
-        label {display: block;
-               margin-bottom: 8px;
-               font-weight: bold;
-               color: aliceblue;
-        }
-        .form-control{width: 100%;
-                      padding: 12px;
-                      border: 1px solid aliceblue;
-                      border-radius: 5px;
-                      box-sizing: border-box;
-        }
-        button { width: 100%;
-                 padding: 12px;
-                 border-radius: 5px;
-                 background: rgb(130, 174, 93);
-                 color: white;
-                 font-size: 16px;
-                 cursor: pointer;
-        }
-        #result {margin-top: 20px;
-                 font-weight: bold;
-                 text-align: center;
-                 color: rgb(255, 255, 255);
-                 border-radius: 2px;
-                 background-color: rgb(214, 175, 128);
-        }
-</style>
+
+            #header {color: cadetblue;
+            background-color: cadetblue ;}
+    </style>
+
+
+
 </head>
-<body>
+<body></body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+     <nav class="navbar navbar-expand-sm navbar-light bg-light" id="#header">
+
+        <div class="container-fluid" id="#header">
+
+            <a class="navbar-brand" href="index.html"> <img src="laptop_008.jpg" alt="logo" height="50px" class="rounded-circle"> </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"> </span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://villman.com/" target="_self"> Shop </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://siliconvalley.com.ph/" target="_self"> Locate </a>
+                    </li>
+                </ul>
+
+                <form class="d-flex">
+                    <input class="form-control me-2" type="text" placeholder="Search">
+                    <button class="btn btn-warning" type="button" style="color: black;"> Search 
+                    </button>
+                </form>
+            </div>
+
+        </div>
+
+    </nav>
+    
+<br>
+ <div class=" p-3 border rounded bg-white h-200 mb-3, mx-auto d-block">
+    <h4 class="text-center "> Looking for a computer?? We got you! <img src="laptop_008.jpg" height="50px" alt="car"> </img></h4>
+    </div>
+
+<div class="container m-auto align-items-center row g-3">
+
+<img src="laptop_008.jpg" class="img-thumbnail shadow col-lg-4 col-md-4 col-12">
+
+<img src="villman_logo_2020.png" class="img-thumbnail shadow col-lg-4 col-md-4 col-12">
+
+<img src="vallet.png" class="img-thumbnail shadow col-lg-4 col-md-4 col-12">
+
+<div class=" p-3 border rounded bg-white h-200 mb-3">
+    Enter your budget to see which products are suitable for you!
+
 
 <form>
-<h2 style="color: aliceblue;"> Difference Calculator </h2>
-<p style="color: aliceblue;"> Enter two numbers to see the difference between them. (Subtraction) </p>
- <label> Enter 1st Number: </label>
- <input type="number" class="form-control" id="num1"> 
- <br> <br> 
- <label> Enter 2nd Number: </label>
- <input type="number" class="form-control" id="num2"> 
- <br> <br>
-<button type="button" class="btn btn-success" onclick="emeraldplus()"> Click for Answer </button>
-<div id="result"> The difference is </div>
+<h2 style="color: black;"> Search for Products</h2>
+
+ <label> Budget (In PHP): </label>
+ <input type="number" class="form-control" id="money"> 
+ <br>
+<button type="button" class="btn btn-success alert-button" onclick="budget()" onclick="result()"> Go </button>
+<br> <br>
+<div id="result" style="font-size: larger;"> You are eligible for.. </div>
 </form>
+</div>
 
 <script>
- function emeraldplus() {
-    let em1 = document.getElementById("num1").value;
-    let em2 = document.getElementById("num2").value;
-
-    let ops = Number(em1) - Number(em2);
+ function budget() {
+    let em1 = document.getElementById("money").value;
     
-    document.getElementById("result").innerHTML = "The difference is " + ops;
+
+    let ops = Number(em1) * Number(0.8)
+    
+    document.getElementById("result").innerHTML = "You are eligible for.. " + ops;
  }
 
-
-
-
-
-
+   function showAlert() {
+            alert(document.getElementById("result").innerHTML);
+        }
 </script>
+ </div>
+
+ 
+<div class=" p-3 border rounded bg-white h-200 mb-3, col-6 mx-auto d-block">
+    <h4 class="text-center "> Locations </h4>
+</div>
+
+<br>
 
 
+<div class=" p-3 border rounded bg-white h-200 mb-3, col-6 mx-auto d-block">
+    <h4 class="text-center "> Villman: <img src="villman_logo_2020.png" height="50px" alt="villman"> </img></h4>
+    <p> Cyberzone, SM City Fairview Main Building Quirino Highway, Corner Regalado Hwy </p>
+</div>
 
+<br>
 
+<div class=" p-3 border rounded bg-white h-200 mb-3, col-6 mx-auto d-block">
+    <h4 class="text-center "> Silicon Valley: <img src="vallet.png" height="100px" alt="siliconvalley"> </img></h4>
+    <p> SM City North EDSA Annex I Tunnel, Bago Bantay, Quezon City, Metro Manila </p>
+</div>
 
+<br>
 
+<div class=" p-3 border rounded bg-white h-200 mb-3, col-6 mx-auto d-block">
+    <h4 class="text-center "> Brands & Recommendations </h4>
+    <p> Acer, Asus, Lenovo <img src="laptop_008.jpg" height="50px"> </p>
+</div>
 
+<br>
+ 
+<br>
 
+<footer id="footer" class="fixed-bottom">
+  <div class="bg-white text-center m-0 p-2">
+   <p> <a href="https://siliconvalley.com.ph/" class="link-primary"> Lawrence Corporations </a> | <a href="https://siliconvalley.com.ph/" class="link-primary"> Contact Us </a> </p>
+    <img src="logo.jpg" height="50px">
+  </div>
+</footer>
 
-
-
-
-
-
-
-
-    
 </body>
 </html>
