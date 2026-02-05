@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Activity</title>
+
+    <style>
+        body {font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+              background-color: rgb(246, 238, 230);
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              height: 100vh;
+              margin: 0;
+            }
+        form {background-color: rgb(69, 82, 57);
+              padding: 30px 25px;
+              border-radius: 10px;
+              width: 320px;
+        }
+        label {display: block;
+               margin-bottom: 8px;
+               font-weight: bold;
+               color: aliceblue;
+        }
+        .form-control{width: 100%;
+                      padding: 12px;
+                      border: 1px solid aliceblue;
+                      border-radius: 5px;
+                      box-sizing: border-box;
+        }
+        button { width: 100%;
+                 padding: 12px;
+                 border-radius: 5px;
+                 background: rgb(130, 174, 93);
+                 color: white;
+                 font-size: 16px;
+                 cursor: pointer;
+        }
+        #result {margin-top: 20px;
+                 font-weight: bold;
+                 text-align: center;
+                 color: rgb(255, 255, 255);
+                 border-radius: 2px;
+                 background-color: rgb(214, 175, 128);
+        }
+</style>
+</head>
+<body>
+
+<form>
+<h2 style="color: aliceblue;"> Difference Calculator </h2>
+<p style="color: aliceblue;"> Enter two numbers to see the difference between them. (Subtraction) </p>
+ <label> Enter 1st Number: </label>
+ <input type="number" class="form-control" id="num1"> 
+ <br> <br> 
+ <label> Enter 2nd Number: </label>
+ <input type="number" class="form-control" id="num2"> 
+ <br> <br>
+<button type="button" class="btn btn-success" onclick="emeraldplus()"> Click for Answer </button>
+<div id="result"> The difference is </div>
+</form>
+
+<script>
+ function emeraldplus() {
+    let em1 = document.getElementById("num1").value;
+    let em2 = document.getElementById("num2").value;
+
+    let ops = Number(em1) - Number(em2);
+    
+    document.getElementById("result").innerHTML = "The difference is " + ops;
+ }
+
+
+
+
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>
